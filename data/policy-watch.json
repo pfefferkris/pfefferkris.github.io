@@ -54,7 +54,7 @@
       "type": "Rule",
       "title": "Charitable Remainder Annuity Trust Listed Transaction",
       "url": "https://www.federalregister.gov/documents/2026/07/09/2026-13851/charitable-remainder-annuity-trust-listed-transaction",
-      "matched": "estate tax"
+      "matched": "gift tax"
     },
     {
       "date": "2026-05-13",
@@ -78,7 +78,7 @@
       "matched": "fiduciary income tax"
     }
   ],
-  "federalRegisterChecked": "2026-11-23",
+  "federalRegisterChecked": "2026-12-01",
   "federalRegisterSource": "Federal Register API, IRS and Treasury rules and proposed rules",
   "cfrParts": [
     {
@@ -106,8 +106,8 @@
       "issueDate": "2026-10-30"
     }
   ],
-  "cfrChecked": "2026-11-23",
+  "cfrChecked": "2026-12-01",
   "cfrSource": "eCFR versioner API",
   "changes": [],
-  "updated": "2026-11-23"
+  "updated": "2026-12-01"
 }
