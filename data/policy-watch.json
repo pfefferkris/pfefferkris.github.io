@@ -78,7 +78,7 @@
       "matched": "fiduciary income tax"
     }
   ],
-  "federalRegisterChecked": "2026-12-01",
+  "federalRegisterChecked": "2026-12-08",
   "federalRegisterSource": "Federal Register API, IRS and Treasury rules and proposed rules",
   "cfrParts": [
     {
@@ -106,8 +106,8 @@
       "issueDate": "2026-10-30"
     }
   ],
-  "cfrChecked": "2026-12-01",
+  "cfrChecked": "2026-12-08",
   "cfrSource": "eCFR versioner API",
   "changes": [],
-  "updated": "2026-12-01"
+  "updated": "2026-12-08"
 }
