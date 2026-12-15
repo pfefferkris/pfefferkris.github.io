@@ -47,7 +47,7 @@
       "type": "Rule",
       "title": "Revising Qualified Domestic Trust Regulations Under Section 2056A To Update Outdated References and Procedures",
       "url": "https://www.federalregister.gov/documents/2026/07/10/2026-13925/revising-qualified-domestic-trust-regulations-under-section-2056a-to-update-outdated-references-and",
-      "matched": "estate tax"
+      "matched": "gift tax"
     },
     {
       "date": "2026-07-09",
@@ -78,7 +78,7 @@
       "matched": "fiduciary income tax"
     }
   ],
-  "federalRegisterChecked": "2026-12-08",
+  "federalRegisterChecked": "2026-12-15",
   "federalRegisterSource": "Federal Register API, IRS and Treasury rules and proposed rules",
   "cfrParts": [
     {
@@ -106,8 +106,8 @@
       "issueDate": "2026-10-30"
     }
   ],
-  "cfrChecked": "2026-12-08",
+  "cfrChecked": "2026-12-15",
   "cfrSource": "eCFR versioner API",
   "changes": [],
-  "updated": "2026-12-08"
+  "updated": "2026-12-15"
 }
