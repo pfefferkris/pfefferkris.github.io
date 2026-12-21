@@ -36,13 +36,6 @@
       "matched": "estate tax"
     },
     {
-      "date": "2026-07-24",
-      "type": "Rule",
-      "title": "Revising Qualified Domestic Trust Regulations Under Section 2056A To Update Outdated References and Procedures; Correction",
-      "url": "https://www.federalregister.gov/documents/2026/07/24/2026-15008/revising-qualified-domestic-trust-regulations-under-section-2056a-to-update-outdated-references-and",
-      "matched": "estate tax"
-    },
-    {
       "date": "2026-07-10",
       "type": "Rule",
       "title": "Revising Qualified Domestic Trust Regulations Under Section 2056A To Update Outdated References and Procedures",
@@ -78,7 +71,7 @@
       "matched": "fiduciary income tax"
     }
   ],
-  "federalRegisterChecked": "2026-12-15",
+  "federalRegisterChecked": "2026-12-21",
   "federalRegisterSource": "Federal Register API, IRS and Treasury rules and proposed rules",
   "cfrParts": [
     {
@@ -103,11 +96,11 @@
       "cfr": "20 CFR part 416",
       "what": "Supplemental Security Income (drives the special needs trust rules)",
       "lastAmended": "2026-04-03",
-      "issueDate": "2026-10-30"
+      "issueDate": "2026-04-03"
     }
   ],
-  "cfrChecked": "2026-12-15",
+  "cfrChecked": "2026-12-21",
   "cfrSource": "eCFR versioner API",
   "changes": [],
-  "updated": "2026-12-15"
+  "updated": "2026-12-21"
 }
