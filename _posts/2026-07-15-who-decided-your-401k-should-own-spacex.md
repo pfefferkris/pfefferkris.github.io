@@ -3,6 +3,7 @@ layout: post
 title: "Who Decided Your 401(k) Should Own SpaceX?"
 description: "A mega-IPO with no real price discovery, billions in losses, dual-class shares, and immediate index inclusion — landing in retirement plans by default. A fiduciary owes beneficiaries more than exposure without recourse."
 date: 2026-07-15 14:00:00 -0400
+image: /img/share/who-decided-your-401k-should-own-spacex.png
 ---
 
 Who decided your 401(k) should own SpaceX?

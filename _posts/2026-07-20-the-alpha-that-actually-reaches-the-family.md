@@ -3,6 +3,7 @@ layout: post
 title: "The Alpha That Actually Reaches the Family: Why Tax Optimization Is Becoming Core Fiduciary Work"
 description: "Cerulli Associates finds tax optimization is now the top development priority for wealth platforms, two years running. For a trustee, that isn't a product trend — it's a duty that was written into the law all along."
 date: 2026-07-20 09:00:00 -0400
+image: /img/share/the-alpha-that-actually-reaches-the-family.png
 ---
 
 Is investment performance still the point if the client keeps less of it every year?

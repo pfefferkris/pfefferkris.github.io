@@ -3,6 +3,7 @@ layout: post
 title: "The Marital Deduction a Widow Almost Lost to a Checkbox"
 description: "An IRS private letter ruling let a grieving spouse fix a botched QTIP election under Sec. 2056(b)(7). The relief exists, but the cleaner path is a protective election the first time."
 date: 2026-07-23 09:30:00 -0400
+image: /img/share/the-marital-deduction-a-widow-almost-lost.png
 ---
 
 What happens to a widow when the people she hired to protect her get one box wrong on a tax return?

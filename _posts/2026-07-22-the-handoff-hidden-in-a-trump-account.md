@@ -3,6 +3,7 @@ layout: post
 title: "The Handoff Hidden Inside a 'Trump Account'"
 description: "Kristian Pfeffer on Sec. 530 'Trump Accounts' and the moment they quietly become a traditional IRA — handing an eighteen-year-old both the money and the duty to manage it."
 date: 2026-07-22 09:30:00 -0400
+image: /img/share/the-handoff-hidden-in-a-trump-account.png
 ---
 
 What does a child actually receive at eighteen, the day a "Trump Account" quietly turns into an IRA?

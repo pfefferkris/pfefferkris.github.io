@@ -3,6 +3,7 @@ layout: post
 title: "The Agreement That Cost Two Children $35 Million Each"
 description: "A family unanimously agreed to end Mom's QTIP trust early and hand everything to Dad. In McDougall v. Commissioner, the Tax Court just priced that handshake at $35,141,321 per child."
 date: 2026-07-30 09:30:00 -0400
+image: /img/share/the-agreement-that-cost-two-children-35-million.png
 ---
 
 What does it cost a family to agree with itself?

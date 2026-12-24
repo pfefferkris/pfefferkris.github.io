@@ -3,6 +3,7 @@ layout: post
 title: "Who Takes the Trust Nobody Gets Rich On?"
 description: "Trust companies keep exiting special needs trusts or pricing out everyday families. A (d)(4)(A) trust protects a child's SSI and Medicaid only if someone will administer it — and thin margins don't cancel the duty."
 date: 2026-07-13 09:00:00 -0400
+image: /img/share/who-takes-the-trust-nobody-gets-rich-on.png
 ---
 
 Every trust department has a list of the accounts it loves. The question that tells you what a firm actually believes is the other list — the trusts nobody gets rich administering.

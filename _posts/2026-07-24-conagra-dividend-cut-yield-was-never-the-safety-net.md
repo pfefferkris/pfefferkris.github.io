@@ -3,6 +3,7 @@ layout: post
 title: "Conagra's Dividend Cut: The Yield Was Never the Safety Net"
 description: "Kristian Pfeffer on Conagra's 50% dividend cut and $2 billion goodwill writeoff, and why a trustee who bought the yield instead of the business gets caught flatfooted."
 date: 2026-07-24 09:30:00 -0400
+image: /img/share/conagra-dividend-cut-yield-was-never-the-safety-net.png
 ---
 
 Is a dividend a promise, or just a number that hasn't been cut yet?

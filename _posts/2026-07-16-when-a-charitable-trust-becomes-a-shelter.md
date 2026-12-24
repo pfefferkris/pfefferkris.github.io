@@ -3,6 +3,7 @@ layout: post
 title: "When a Charitable Trust Becomes a Shelter: The IRS Draws a Line on CRATs"
 description: "New IRS regs make certain CRAT schemes listed transactions, with steep penalties for skipping disclosure. Call it more paperwork if you like — a CRAT that puts the charity first has nothing to hide."
 date: 2026-07-16 09:00:00 -0400
+image: /img/share/when-a-charitable-trust-becomes-a-shelter.png
 ---
 
 Should a charitable trust ever double as a tax shelter?

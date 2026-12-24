@@ -3,6 +3,7 @@ layout: post
 title: "The Wall That Didn't Hold: Control, Irrevocable Trusts, and a $111 Million Lesson"
 description: "In C.S. v. R.H., a husband placed $111 million in irrevocable trusts yet kept trustee and investment control. A New York divorce court folded it into the marital estate. The tax plan held; the wall did not."
 date: 2026-07-15 09:00:00 -0400
+image: /img/share/the-wall-that-didnt-hold-control-and-irrevocable-trusts.png
 ---
 
 Can an irrevocable trust shield assets when the grantor never truly lets go?

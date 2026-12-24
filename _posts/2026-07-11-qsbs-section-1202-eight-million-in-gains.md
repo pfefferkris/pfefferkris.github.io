@@ -1,8 +1,9 @@
 ---
 layout: post
-title: "How One Founder Erased $8 Million in Gains — and the Fine Print of Section 1202"
+title: "How One Founder Erased $8 Million in Gains, and the Fine Print of Section 1202"
 description: "IRC §1202 lets founders exclude gain on qualified small business stock, and trust stacking can multiply it. A powerful tool for concentrated wealth — but only if the holding-period and asset tests are met."
 date: 2026-07-11 09:00:00 -0400
+image: /img/share/qsbs-section-1202-eight-million-in-gains.png
 ---
 
 How do you shelter eight million dollars in gains from tax — legally, and in daylight?

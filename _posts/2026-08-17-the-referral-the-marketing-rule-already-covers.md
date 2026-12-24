@@ -3,6 +3,7 @@ layout: post
 title: "The Referral the Marketing Rule Already Covers"
 description: "FINNY AI now charges advisors a perpetual share of assets from any client it helps bring in. That is not a pricing quirk. It is exactly the compensated endorsement the SEC's Marketing Rule was written to make advisors disclose."
 date: 2026-08-17 17:45:00 -0400
+image: /img/share/the-referral-the-marketing-rule-already-covers.png
 ---
 
 Would a prospective client still say yes if she knew a fee kept coming out of her account for as long as she stayed, paid to the tool that found her?

@@ -3,6 +3,7 @@ layout: post
 title: "When Silence Becomes the Violation: The IRS Lists Abusive CRAT Transactions"
 description: "The IRS named certain charitable remainder annuity trust transactions as listed transactions. The structure served real donors too — but now non-disclosure, not the strategy itself, is the reportable offense."
 date: 2026-07-12 09:00:00 -0400
+image: /img/share/silence-is-the-violation-irs-lists-crat-transactions.png
 ---
 
 Would you administer a trust built to erase the gain on a business sale?

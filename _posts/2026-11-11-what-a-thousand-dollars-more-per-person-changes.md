@@ -3,6 +3,7 @@ layout: post
 title: "What a Thousand Dollars More per Person Changes"
 description: "Rev. Proc. 2026-35 lifts the 2027 annual gift exclusion to $20,000 and the basic exclusion to $15.48 million. Few families will ever owe federal estate tax, so why should the annual number still matter?"
 date: 2026-11-11 09:05:00 -0500
+image: /img/share/what-a-thousand-dollars-more-per-person-changes.png
 ---
 
 If almost no family will ever owe federal estate tax, why should anyone care that the annual gift exclusion went up by $1,000?

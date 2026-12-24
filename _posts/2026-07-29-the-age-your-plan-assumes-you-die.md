@@ -3,6 +3,7 @@ layout: post
 title: "The Age Your Plan Assumes You Die"
 description: "Nearly 90% of advisors accept the age-90 or age-95 default in their planning software. For a trustee owing impartiality under N.C.G.S. 36C-8-803, that unexamined number quietly picks a winner between income and remainder beneficiaries."
 date: 2026-07-29 09:30:00 -0400
+image: /img/share/the-age-your-plan-assumes-you-die.png
 ---
 
 What is the one number in a retirement plan that nobody actually chose?

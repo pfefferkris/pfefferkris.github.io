@@ -3,6 +3,7 @@ layout: post
 title: "The Trust the Creditors Could Reach, and the Assets They Could Not"
 description: "A revocable trust stays liable for a settlor's debts at death. The Michigan Supreme Court's decision in Fowler shows why a 401(k) and a life insurance policy payable to that trust can still stay out of creditors' reach."
 date: 2026-11-05 08:20:00 -0500
+image: /img/share/the-trust-the-creditors-could-reach-and-the-assets-they-could-not.png
 ---
 
 Is a revocable trust a safe harbor from a settlor's creditors?

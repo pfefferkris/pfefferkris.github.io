@@ -3,6 +3,7 @@ layout: post
 title: "The Comparison Most Investors Make Before Tax"
 description: "A rental and a stock portfolio are usually compared on pretax numbers. The fair comparison is after tax cash on cash return on both sides, and the depreciation rules are why the answer changes."
 date: 2026-12-07 08:30:00 -0500
+image: /img/share/the-comparison-most-investors-make-before-tax.png
 ---
 
 When you ask whether your rental property is earning its keep, what are you comparing it to, and are you counting the taxes on both sides?

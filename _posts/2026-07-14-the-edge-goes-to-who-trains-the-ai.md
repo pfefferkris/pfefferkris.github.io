@@ -3,6 +3,7 @@ layout: post
 title: "The Edge Goes to Who Trains the AI, Not Who Commands It"
 description: "Twilio's turnaround is a preview of a wider shift: AI is a labor resource, and the advantage belongs to the people who teach it — not the ones who bark orders at it."
 date: 2026-07-14 09:00:00 -0400
+image: /img/share/the-edge-goes-to-who-trains-the-ai.png
 ---
 
 What if the winners in this economy are not the people who *command* AI, but the ones who *train* it?

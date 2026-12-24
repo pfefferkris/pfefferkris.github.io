@@ -3,6 +3,7 @@ layout: post
 title: "The Nephew Who Read the Statement"
 description: "An adviser took $3.5 million from a client of about 90, and a nephew reading the account statements found the gap. What SEC v. Cho teaches families about oversight, trusted contacts, and the duty to report."
 date: 2026-12-24 09:54:07 -0500
+image: /img/share/the-nephew-who-read-the-statement.png
 ---
 
 If someone were quietly taking your parents' money, who in the family would notice?

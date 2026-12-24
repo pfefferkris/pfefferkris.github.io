@@ -3,6 +3,7 @@ layout: post
 title: "The Trustee Who Drained a Trust to $41 and the Penalty He Couldn't Argue Down"
 description: "A disbarred attorney emptied the trust he drafted, then argued he was too broke to pay the penalty. In Moramarco v. Nowakoski, California held that Probate Code 859 doesn't ask what you can afford — only what you took."
 date: 2026-07-27 09:30:00 -0400
+image: /img/share/the-trustee-who-drained-a-trust-to-41-dollars.png
 ---
 
 What is a trustee's promise worth if breaking it costs him only whatever he still happens to have left?

@@ -3,6 +3,7 @@ layout: post
 title: "The Relationship the Statute Already Requires"
 description: "Banks call the $124 trillion wealth transfer a retention problem. Under N.C.G.S. 36C-8-813, a trustee already owes the remainder beneficiaries information. The relationship is not a growth strategy. It is a duty."
 date: 2026-08-03 09:30:00 -0400
+image: /img/share/the-relationship-the-statute-already-requires.png
 ---
 
 Who at your institution has ever spoken to the person who inherits this account?

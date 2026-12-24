@@ -2,6 +2,7 @@
 layout: post
 title: "A Fiduciary Mindset, Learned the Hard Way: From the 82nd Airborne to the Trust Office"
 description: "Kristian Pfeffer on how six years as a U.S. Army logistics officer — accountable for $15M of other people's property — became the foundation for a career in trust administration and wealth management."
+image: /img/share/fiduciary-mindset-from-the-82nd-airborne.png
 ---
 
 The first time I signed for something I couldn't afford to lose, I was a lieutenant in the 82nd Airborne Division, and the something was $7 million of equipment in a combat zone.

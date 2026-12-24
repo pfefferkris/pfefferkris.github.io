@@ -3,6 +3,7 @@ layout: post
 title: "The Heir Who Was Helped Too Fast"
 description: "A parent dies, an advisor leaps into action, and the family's best tax option quietly expires. Under IRC Section 2518, helping an heir can be the act that ends the heir's right to disclaim."
 date: 2026-11-04 08:30:00 -0500
+image: /img/share/the-heir-who-was-helped-too-fast.png
 ---
 
 Can the fastest service to a grieving family be the very thing that costs them the most?
