@@ -2,7 +2,7 @@
 layout: post
 title: "The Nephew Who Read the Statement"
 description: "An adviser took $3.5 million from a client of about 90, and a nephew reading the account statements found the gap. What SEC v. Cho teaches families about oversight, trusted contacts, and the duty to report."
-date: DATEHERE -0500
+date: 2026-12-24 09:54:07 -0500
 ---
 
 If someone were quietly taking your parents' money, who in the family would notice?
@@ -31,7 +31,7 @@ Trust law is built around the same insight. In North Carolina, G.S. 36C-8-813 re
 
 ## Three things to do this week
 
-* **Name a trusted contact.** [FINRA Rule 4512](https://www.finra.org/rules-guidance/rulebooks/finra-rules/4512) directs brokerage firms to ask for a person they may call about possible financial exploitation. TRUSTEDLINE
+* **Name a trusted contact.** [FINRA Rule 4512](https://www.finra.org/rules-guidance/rulebooks/finra-rules/4512) directs brokerage firms to ask for a person they may call about possible financial exploitation. The choice is voluntary, it costs nothing, and [it gives that person no power to trade, withdraw, or decide](https://www.finra.org/investors/investing/investment-accounts/brokerage-accounts/trusted-contacts).
 * **Read the statement that comes from the firm.** Compare anything an adviser hands you with the statement or website of the firm that actually holds the assets. If the two do not match, call the firm's main number, not the adviser.
 * **Give a second person a view.** Many families can arrange duplicate statements for a child, a niece, or an attorney. For larger or more complicated estates, a trustee with a duty to report can fill that role.
 
