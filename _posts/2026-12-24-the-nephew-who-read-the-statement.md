@@ -31,9 +31,11 @@ Trust law is built around the same insight. In North Carolina, G.S. 36C-8-813 re
 
 ## Three things to do this week
 
-* **Name a trusted contact.** [FINRA Rule 4512](https://www.finra.org/rules-guidance/rulebooks/finra-rules/4512) directs brokerage firms to ask for a person they may call about possible financial exploitation. The choice is voluntary, it costs nothing, and [it gives that person no power to trade, withdraw, or decide](https://www.finra.org/investors/investing/investment-accounts/brokerage-accounts/trusted-contacts).
-* **Read the statement that comes from the firm.** Compare anything an adviser hands you with the statement or website of the firm that actually holds the assets. If the two do not match, call the firm's main number, not the adviser.
-* **Give a second person a view.** Many families can arrange duplicate statements for a child, a niece, or an attorney. For larger or more complicated estates, a trustee with a duty to report can fill that role.
+**Name a trusted contact.** [FINRA Rule 4512](https://www.finra.org/rules-guidance/rulebooks/finra-rules/4512) directs brokerage firms to ask for a person they may call about possible financial exploitation. The choice is voluntary, it costs nothing, and [it gives that person no power to trade, withdraw, or decide](https://www.finra.org/investors/investing/investment-accounts/brokerage-accounts/trusted-contacts).
+
+**Read the statement that comes from the firm.** Compare anything an adviser hands you with the statement or website of the firm that actually holds the assets. If the two do not match, call the firm's main number, not the adviser.
+
+**Give a second person a view.** Many families can arrange duplicate statements for a child, a niece, or an attorney. For larger or more complicated estates, a trustee with a duty to report can fill that role.
 
 Firms have a tool as well. Under [FINRA Rule 2165](https://www.finra.org/rules-guidance/rulebooks/finra-rules/2165), a brokerage firm may place a temporary hold on a disbursement when it reasonably believes a client who is 65 or older is being exploited. A trusted contact gives the firm someone to call when it does.
 
